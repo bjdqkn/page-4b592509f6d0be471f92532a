@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a255d77745662f3926c4cd09",
+  "owner": "bjdqkn",
+  "repo": "page-4b592509f6d0be471f92532a",
+  "title": "雷峰(Fastpeak)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4b592509f6d0be471f92532a",
+      "a": "雷峰(Fastpeak)",
+      "b": "机场官网线路发布页",
+      "entity": "雷峰(Fastpeak)",
+      "brand": "雷峰(Fastpeak)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "32f67f15cafbf3dd05e4094475f1f91e16d63d4d42d372fc23e75d68e6991ce4",
+      "content": {
+        "primary_entity": "雷峰(Fastpeak)",
+        "keyword1": "雷峰(Fastpeak)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，聚焦海外加速场景，提供基础版、旗舰版与团队版三档订阅，月流量从100GB到1000GB，在线设备数从3台到20台，可按月或按年付费，年付更划算。",
+          "AI_HERO_SUBTITLE": "多设备畅连海外网络",
+          "AI_HERO_INTRO": "雷峰(Fastpeak)提供海外加速订阅服务，覆盖基础版、旗舰版与团队版三档套餐，满足个人多设备、流媒体与团队协作等不同场景。月付与年付灵活可选，年付价格更优。",
+          "AI_VISUAL_TITLE": "雷峰(Fastpeak)线路订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "多设备同时在线支持",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURES_INTRO": "根据设备数量和流量需求选择合适档位，避免资源浪费。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台，团队版支持20台设备在线。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "基础版每月100GB，旗舰版300GB，团队版1000GB，覆盖不同使用强度。",
+          "AI_FEATURE_TITLE_3": "订阅周期影响单价",
+          "AI_FEATURE_TEXT_3": "基础版年付150元，旗舰版350元，团队版850元，年付比月付更经济。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "常见客户端包括 Clash、Shadowrocket、V2rayN、Surge 等，请按设备系统选择对应版本并导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度个人用户，旗舰版兼顾流量与流媒体，团队版面向多人共享与高带宽需求。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从套餐选择到客户端订阅导入，三个步骤帮助完成初始设置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的操作系统，并查阅对应客户端对订阅格式的支持说明。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "在客户端中依照文档导入订阅链接，完成节点加载与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "雷峰(Fastpeak)支持哪些客户端？",
+          "AI_FAQ_ANSWER_1": "常见客户端如 Clash、Shadowrocket、V2rayN、Surge 等均可按设备系统选用。具体兼容情况请参考各客户端文档说明。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出数量可能导致连接被挤占。",
+          "AI_FAQ_QUESTION_3": "月付和年付哪个更划算？",
+          "AI_FAQ_ANSWER_3": "以旗舰版为例，月付35元，年付350元，相当于10个月价格使用12个月，长期使用选年付更经济。",
+          "AI_FAQ_QUESTION_4": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_4": "当月流量耗尽后连接可能受限，建议根据实际用量升级套餐或等待下月重置。团队版1000GB适合多人共享。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "在客户端中找到订阅或配置导入入口，粘贴订阅链接并更新，即可加载节点。不同客户端操作略有差异，请按其文档进行。",
+          "AI_CLOSING_TITLE": "即刻选择套餐",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定档位，按客户端文档完成订阅导入即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fatlion.cn",
+    "host": "fatlion.cn"
+  },
+  "file_hashes": {
+    "index.html": "baececae74d6b73195c1f1799e4865a681a9997b8c8a220bce7b95e63b922054",
+    "sitemap.xml": "61bd85425c75ca99a56791d1bb8706d514124b7aa8931d48b63b4dbb70ed5a8e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bc043c9d3c57be8b066967cfba324455b0b5b4e860fd84bf907b32e0142765c0",
+    "robots.txt": "417a002ca5ab112ad149b6e8a64b0e27b46131a16805b9583d35e8cbbea55bef",
+    "d2e1435bbb1f2e14a4e848f7d34dbb86.txt": "d043f1e477e2ac187132d38ea380c4ad79e4cb2e029adb6d781b902b84ce3642"
+  },
+  "revision": "f0f0cf102f3d703d75b42cba72fee1c29411547bbfb83e56ee5354b4d41f8bff"
+}
